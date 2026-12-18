@@ -1,0 +1,40 @@
+body{
+  font-family:arial,sans-serif;
+  background-color:#f2f4f8
+  margin:0;
+
+header{
+  background-color:#243b55;
+  color:white;
+  text-align:center;
+  padding:20px;
+}
+
+  .container{
+    background-color:white;
+    width: 80%;
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 20px;
+    bprder-radius: 10px;
+  }
+
+  input{
+    width: 95%;
+    padding: 10px;
+    margin: 8px 0;
+  }
+
+  button{
+    background-color:#243b55;
+    color:white;
+    padding: 10px 20px;
+    border:none;
+    cursor:pointer;
+  }
+
+  li{
+    padding: 10px;
+    border-bottom: 1px solid#ddd;
+  }
+  
