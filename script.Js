@@ -13,7 +13,7 @@ let li=document.createElement("li")
 
 li.textContent=bookName+"-"+author;
 
-document.getElementByld("bookList").appendchi
+document.getElementByld("bookList").appendChi
 ld(li);
 document.getElementByld("bookName").value="";
 document.getElementByld("author").value="";
