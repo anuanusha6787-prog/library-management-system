@@ -1,11 +1,11 @@
 function addBook(){
 let bookName=
-document.getElementByld("bookname").value;
+document.getElementByld("bookName").value;
 let author=
 document.getElementByld("author").value;
 
 if(bookName===""|| author===""){
-alert("please enter all details");
+alert("Please enter all details");
 return;
 }
 
@@ -15,6 +15,6 @@ li.textContent=bookName+"-"+author;
 
 document.getElementByld("bookList").appendchi
 ld(li);
-document.getElementByld("bookname").value="";
+document.getElementByld("bookName").value="";
 document.getElementByld("author").value="";
 }
