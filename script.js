@@ -18,6 +18,19 @@ function addBook() {
     };
 
     li.appendChild(deleteButton);
+    let editButton = document.createElement("button");
+editButton.textContent = "Edit";
+
+editButton.onclick = function() {
+    let newName = prompt("Enter new book name:");
+    let newAuthor = prompt("Enter new author name:");
+
+    if (newName && newAuthor) {
+        li.firstChild.textContent = newName + " - " + newAuthor;
+    }
+};
+
+li.appendChild(editButton);
 
     document.getElementById("bookList").appendChild(li);
 
