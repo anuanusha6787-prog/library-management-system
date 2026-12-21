@@ -13,9 +13,9 @@ function addBook() {
     let deleteButton=document.createElement("button");
     deleteButton.textContent="Delete";
     
-    deleteButton.onclick=function(){
+    deleteButton.addEventListener("click",function(){
         li.remove();
-    };
+    });
     
     li.appendChild(deleteButton);
 
