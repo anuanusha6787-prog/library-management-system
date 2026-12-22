@@ -38,15 +38,15 @@ li.appendChild(editButton);
     document.getElementById("author").value = "";
 
     function searchBook(){
-        let input=document.getElementById("searchInput").value.to LowerCase();
-        let rows=document.querySelectAll("#bookList tr");
+        let input=document.getElementById("searchInput").value.toLowerCase();
+        let rows=document.querySelectAll("#bookList li");
 
-        rows.forEach(row=>{
-        let bookName=row.cells[0].textContent.toLowerCase();
-            if(bookName.includes(input)){
-                row.style.display="";
-            }else{
-                row.style.display="none";
+        books.forEach(book =>{
+        let bookText = book.textContent.toLowerCase();
+            if (bookText.includes(input)) {
+                book.style.display = "";
+            } else {
+                book.style.display = "none";
             }
         });
     }
