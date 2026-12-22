@@ -40,13 +40,8 @@ function addBook() {
     document.getElementById("bookName").value = "";
     document.getElementById("author").value = "";
 }
-function addBook() {
-    // Your existing Add Book code
-}
-
-// Paste Search Book function here
 function searchBook() {
-    let input = document.getElementById("searchInput").value.toLowerCase();
+    let input = document.getElementById("searchInput").value.toLowerCase().trim();
 
     let books = document.querySelectorAll("#bookList li");
 
@@ -54,7 +49,7 @@ function searchBook() {
         let bookText = book.querySelector("span").textContent.toLowerCase();
 
         if (bookText.includes(input)) {
-            book.style.display = "";
+            book.style.display = "list-item";
         } else {
             book.style.display = "none";
         }
