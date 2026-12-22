@@ -45,10 +45,10 @@ function searchBook() {
 
     let books = document.querySelectorAll("#bookList li");
 
-    books.forEach(book => {
-        let bookText = book.querySelector("span").textContent.toLowerCase();
+    books.forEach(function(book) {
+        let bookName = book.querySelector("span").textContent.toLowerCase();
 
-        if (bookText.includes(input)) {
+        if (bookName.includes(input)) {
             book.style.display = "list-item";
         } else {
             book.style.display = "none";
