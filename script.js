@@ -36,4 +36,19 @@ li.appendChild(editButton);
 
     document.getElementById("bookName").value = "";
     document.getElementById("author").value = "";
-}
+
+    function searchBook(){
+        let input=document.getElementById("searchInput").value.to LowerCase();
+        let rows=document.querySelectAll("#bookList tr");
+
+        rows.forEach(row=>{
+        let bookName=row.cells[0].textContent.toLowerCase();
+            if(bookName.includes(input)){
+                row.style.display="";
+            }else{
+                row.style.display="none";
+            }
+        });
+    }
+
+        }
